@@ -16,9 +16,9 @@ You are looking at `agent-readable-repo-lab`, an experimental repo about progres
 - README: <https://github.com/dfinke/agent-readable-repo-lab/blob/main/README.md>
 - AGENTS.md: <https://github.com/dfinke/agent-readable-repo-lab/blob/main/AGENTS.md>
 - llms.txt: <https://github.com/dfinke/agent-readable-repo-lab/blob/main/llms.txt>
-- Quickstart: [quickstart](quickstart.md)
-- Examples: [examples](examples.md)
-- API docs: [api](api.md)
+- Quickstart: [quickstart](quickstart.html)
+- Examples: [examples](examples.html)
+- API docs: [api](api.html)
 - Tests: <https://github.com/dfinke/agent-readable-repo-lab/blob/main/tests/Invoke-ToyReport.Tests.ps1>
 
 ## Why This Exists
@@ -41,4 +41,4 @@ cd agent-readable-repo-lab
 pwsh -NoProfile -File ./examples/basic.ps1
 ```
 
-Then review the [agent evaluation checklist](agent-evaluation.md).
+Then review the [agent evaluation checklist](agent-evaluation.html).
