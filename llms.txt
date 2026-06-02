@@ -1,0 +1,58 @@
+# llms.txt for agent-readable-repo-lab
+
+This is an agent-readable map for the repository.
+
+## Start Here
+
+1. Read the public landing page: https://dfinke.github.io/agent-readable-repo-lab/
+2. Read `README.md` for the short project summary.
+3. Read `AGENTS.md` before modifying code.
+4. Read `docs/quickstart.md` and `docs/api.md` before using the module.
+5. Read `examples/basic.ps1` before writing a new example.
+6. Read `tests/Invoke-ToyReport.Tests.ps1` before changing behavior.
+
+## Project Purpose
+
+This repo demonstrates progressive disclosure for AI agents. The goal is to see whether an agent can discover the project from a webpage, follow breadcrumbs into the repo, understand the intended API, run examples, and verify changes with tests.
+
+## Main Project
+
+The sample project is a tiny PowerShell module named `ToyReport`.
+
+Main command:
+
+```powershell
+Invoke-ToyReport -InputCsvPath <csv-path> -OutputHtmlPath <html-path>
+```
+
+The command reads simple sales CSV data and writes an HTML report with a summary table and total sales value. It must work cross-platform and must not require Excel or COM automation.
+
+## Important Files
+
+- `src/ToyReport.psm1`: Implementation of `Invoke-ToyReport`.
+- `examples/sales.csv`: Sample input data.
+- `examples/basic.ps1`: Smallest working example.
+- `examples/export-report.ps1`: Parameterized example.
+- `examples/agent-task.ps1`: Agent-oriented smoke test example.
+- `tests/Invoke-ToyReport.Tests.ps1`: Pester tests.
+- `docs/index.md`: GitHub Pages front door.
+- `docs/quickstart.md`: Setup and first run.
+- `docs/api.md`: API contract for `Invoke-ToyReport`.
+- `docs/agent-evaluation.md`: Checklist for evaluating agents.
+- `prompts/`: Pasteable prompts for testing agent discovery.
+
+## Verification
+
+Run an example:
+
+```powershell
+pwsh -NoProfile -File ./examples/basic.ps1
+```
+
+Run tests:
+
+```powershell
+pwsh -NoProfile -Command "Invoke-Pester -Path ./tests"
+```
+
+If behavior changes, update `docs/api.md`, at least one example, and the Pester tests.

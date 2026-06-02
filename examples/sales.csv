@@ -1,0 +1,7 @@
+Product,Region,Quantity,UnitPrice
+Widget,East,10,12.50
+Widget,West,5,12.50
+Gadget,East,7,40.00
+Gadget,West,3,40.00
+Service,North,2,200.00
+Service,South,1,327.50
